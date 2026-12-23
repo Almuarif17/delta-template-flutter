@@ -1,0 +1,7 @@
+# udu.yml — read by release.yml + DeltaDeck (Flutter template)
+package: __PACKAGE_ID__
+repo: __GITHUB_REPO__
+track: stable
+keepBases: 3
+patchTool: bsdiff
+apkPath: build/app/outputs/flutter-apk/app-release.apk
