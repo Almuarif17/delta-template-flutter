@@ -9,7 +9,7 @@ Repo **Settings** → tick **Template repository** → Save.
 `__PACKAGE_ID__` · `__APP_NAME__` · `__GITHUB_REPO__` · `__TRACK__`
 
 ## What's here
-- `.github/workflows/release.yml` — builds signed APK (deterministic flags = small patches), then calls `Almuarif17/delta-kit` `@v1`
+- `.github/workflows/release.yml` — builds signed APK (deterministic flags = small patches), then calls `Almuarif17/delta-kit` `@v2`
 - `udu.yml` — app config read by workflow + DeltaDeck
 - `lib/udu_update_screen.dart` — pre-wired "Check for updates" screen (copy into app)
 
